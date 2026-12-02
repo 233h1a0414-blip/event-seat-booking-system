@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.create_account_profile() FROM authenticated,service_role;
